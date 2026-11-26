@@ -89,7 +89,7 @@ Change `placeOrder` so that, when shipping fails, the payment is refunded and th
 <details>
 <summary>Solution</summary>
 
-```ts
+```ts nocheck
 placeOrder(order: Order): string {
   this.inventory.reserve(order.sku);
   const paymentId = this.payments.charge(order.email, order.amount);

@@ -89,7 +89,7 @@ Modifica `placeOrder` in modo che, quando la spedizione fallisce, il pagamento v
 <details>
 <summary>Soluzione</summary>
 
-```ts
+```ts nocheck
 placeOrder(order: Order): string {
   this.inventory.reserve(order.sku);
   const paymentId = this.payments.charge(order.email, order.amount);
